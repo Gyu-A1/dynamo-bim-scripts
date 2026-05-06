@@ -1,0 +1,81 @@
+''' if문과 조건식 연습
+
+#if문 활용
+money = 30000
+temony = 10000
+if money > 10000 or tmoney > 10000:
+    print("너 잘 하고 있어")
+
+# in 및 
+ABC = 30000 not in [money]
+print(ABC)
+
+# pass 및 in 활용
+pocaket = [money, "phone", "carf"]
+if money > 40000 or "phne" in pocaket:
+    pass
+else:
+    print("으아아아")
+
+# elif 활용
+if "ddd" in pocaket:
+    print("이게 어떻게 있노")
+elif "ss" in pocaket:
+    print("너 뭐야 ㅋㅋ")
+elif "phone" in pocaket:
+    print("v 폰 발견")
+else: pocaket.append("doraamon")
+print(pocaket)
+
+#match를 사용해보자
+match pocaket:
+    case "carf" | "phone" :
+        print("돈이나 폰이 있네")
+
+
+#조건식 간단화 표현 방법
+aa = 10
+aaB = 20 if aa >15 else 30
+print(aaB)
+'''
+
+'''
+# while문 활용 => 조건문이 참일 동안 계속 반복
+a = 1
+while a <= 3:
+    b = 1 
+    while b < 10:
+        print(f"{a} x {b} = {a*b}")
+        b += 1
+    a += 1
+'''
+"""
+# for문 활용
+
+score = {"민하" : 90, "규선" : 60, "예인" :40, "민지" : 20, "민수": 10}
+
+number = list(score.keys())
+
+x = -1
+for a in score.values():
+    x = x +1
+    
+    if a >= 90:
+
+        print(f"{number[x]} 합격") 
+    else: print(f"{number[x]} 불합격")
+
+for c in range(1,11):
+    for b in range(1,10):
+        print(c*b, end =" ")
+    print('')
+"""
+# for 문 else 및 컴프리션 활용
+
+cal = [x*y for x in range(1,10)
+           for y in range(1,10)]
+
+print(cal)
+
+for x, k in zip([1,2,3], [2,3,5]):
+    print(x * k)
