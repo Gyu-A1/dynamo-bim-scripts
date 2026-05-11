@@ -1,0 +1,64 @@
+'''
+복습 문제 — 함수
+문제 1 — 기본 함수
+
+두 숫자를 입력받아 합을 반환하는 함수 add(a, b) 만들고 출력해봐.
+'''
+def add(a, b):
+    return a + b
+
+print(add(33, 44))
+
+
+'''
+문제 2 — 기본값 인수
+
+부재 이름과 개수를 입력받는 함수 member_count(name, count=1) 만들고
+
+member_count("기둥", 5) 호출
+member_count("보") 호출 (기본값 사용)
+둘 다 출력해봐.
+'''
+def member_counter(name, count=1):
+    print(f"{name}의 개수는 {count}개입니다.")
+    return
+
+member_counter("기둥", 5)
+member_counter("보")
+
+
+
+
+
+'''
+문제 3 — 여러 값 반환
+
+가로 width, 세로 height 를 입력받아
+넓이와 둘레를 동시에 반환하는 함수 calc(width, height) 만들어봐.
+'''
+def calc(width, height):
+    area = width * height
+    permi = 2 * (width + height)
+    return area, permi
+
+print(calc(3, 5))
+
+
+'''
+문제 4 — 종합
+
+층수 리스트 [3, 7, 12, 2, 9] 를 받아서
+각 층수가 고층/중층/저층인지 반환하는 함수 classify(floor) 만들고
+for문으로 리스트 전체에 적용해서 출력해봐.
+'''
+
+def classify(floor):
+    if floor >= 10:
+        return "고층"
+    elif floor >= 5:
+        return "중층"
+    else:
+        return "저층"
+    
+floors = [3, 7, 12, 2, 9]
+print([classify(floor) for floor in floors])
